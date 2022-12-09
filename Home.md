@@ -59,6 +59,11 @@ Para hacer nuestro proyecto hemos usado los siguientes elementos:
 La parte de comunicación la hemos conseguido usando App Inventor https://appinventor.mit.edu/ para conectar el bluethoot con el movil.
 Esta aplicación nos proporciona código para cualquier interfaz personalizada que queramos utilizar.
 
+## Comportamiento
+
+El  robot conta de 4 ruedas motrices y no tiene eje direccional por lo que tiene "controles de tanque" y lo conseguimos girar cambiando velocidades en cada lado de las ruedas. Hemos configurado los controles para que nos podamos abstraer de esto y girarlo con solo 4 acciones basicas: _forward, left, right y back_
+
+**foto de la interfaz q vemosen el movil
 
 
 
