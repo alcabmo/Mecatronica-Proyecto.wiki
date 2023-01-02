@@ -24,7 +24,7 @@ Nosotros hemos probado usando las siguientes:
 Esta aplicación esta pensada para lo que necesitamos, una aplicación que pueda comunicarse con una placa Arduino, por lo que existían muchas facilidades a la hora de desarrollar. Finalmente no es la que hemos usado ya que la versión gratuita ofrece un número de botones limitados que estaban por debajo de los que teníamos pensado usar.
 
 <p align="center">
-  <img width="277" height="600" src="http://espcopter.com/wp-content/uploads/2018/07/remotexy.png">
+  <img width="600" height="277" src="http://espcopter.com/wp-content/uploads/2018/07/remotexy.png">
 </p>
 
 #### [MIT App Inventor](https://appinventor.mit.edu/)
