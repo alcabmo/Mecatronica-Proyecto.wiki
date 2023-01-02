@@ -1,6 +1,6 @@
 # Proyecto de Mecatrónica 2022: Robot tractor
 
-_Por Guillermo Bernal Ruíz , Alejandro Cabrera Moreno, José Manuel Tostado Felipe_
+_Por Guillermo Bernal Ruíz , José Manuel Tostado Felipe y Alejandro Cabrera_
 
 ## Robot tractor
 
