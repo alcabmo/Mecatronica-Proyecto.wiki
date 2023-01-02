@@ -40,7 +40,7 @@ El sistema de visualización simulada en el móvil es algo tosco pero así serí
 Y la programación es la siguiente:
 
 <p align="center">
-  <img width="277" height="600" src="https://i.gyazo.com/60fa55f2d0d7de2f50e4cef5e57a621f.png">
+  <img width="700" height="500" src="https://i.gyazo.com/60fa55f2d0d7de2f50e4cef5e57a621f.png">
 </p>
 
 Como vemos se define la lógica de búsqueda del dispositivo y comandado de acciones bastante fácil.
