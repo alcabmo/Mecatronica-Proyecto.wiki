@@ -14,10 +14,3 @@ Este tractor, que funciona con Arduino, es teleoperado vía bluetooth y consta d
 <p align="center">
   <img src="https://i.gyazo.com/3658b0d9328061116e11e5675215771e.jpg">
 </p>
-
-
-## Por qué un tractor
-
-<p align="center">
-  <img src="https://s3-eu-west-1.amazonaws.com/topmaquinaria-static/aimages/189/361/4fa/77a/48b/ae3/346094/standard/49083332_large_26084.jpg?1633377784">
-</p>
